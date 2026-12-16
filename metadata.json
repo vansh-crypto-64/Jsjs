@@ -1,0 +1,6 @@
+{
+  "name": "Nova3D",
+  "description": "Mobile 3D modeling, sculpting, rigging, UV mapping, and keyframe animation studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
